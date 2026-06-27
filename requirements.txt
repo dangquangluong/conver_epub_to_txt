@@ -1,0 +1,5 @@
+PyQt5==5.15.11
+EbookLib==0.20
+beautifulsoup4==4.14.3
+lxml==6.1.0
+pyinstaller==6.20.0
